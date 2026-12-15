@@ -1,18 +1,32 @@
-## Hi, I'm Venia 👋
+# Hi, I'm Venia
 
-Computer Science student at Northeastern University (Class of 2029) with interests in software and systems engineering. Looking for more learning opportunities.
+I'm a Computer Science student at **Northeastern University** (Class of 2029), concentrating in systems and interested in building secure, reliable software. I'm looking for **software engineering internships for Summer 2027**.
 
-What I'm currently building 🔨 
+### What I'm building
 
-Vamo: Full-stack social travel discovery app building with friends in Oasis @ Northeastern (Fall 2026). Building with React, Node, Supabase, and TypeScript.
-Automated Chessboard: Integrating software with an XY motion system and electromagnet for human and computer gameplay. Building with C++ and Arduino. 
+**Vamo** · Developer, Oasis Accelerator Program<br>
+A cross-platform social travel discovery app launching Fall 2028. I programmed the authentication flow, onboarding process, and post management features. `React Native` `Expo` `TypeScript` `Node.js` `Supabase`
 
-🧰 Tech I Know
+**Automated Chessboard** · Software Developer, NSBE x SHPE team<br>
+A chessboard that moves its own pieces for human-vs-human and human-vs-computer games. I'm programming the LCD interface and arcade controls for piece movement, game selection, and timers. `C++` `Arduino`
 
-Languages: Java, Python, TypeScript, C++
-Frameworks & tools: React, Git, Expo, Node.js
-Currently learning: Linux
+**Radius Circles** · Team Minds United, Verizon Smart Campus Competition<br>
+An AI-powered SOS feature that extends Verizon Family to college students by alerting their three closest trusted contacts. I built the business case, and we're one of 8 Northeastern teams advancing to the Spring 2027 round.
 
-📫 Get in touch
+### Tech I work with
 
-https://www.linkedin.com/in/printemps/ · printemps.v@northeastern.edu 
+**Languages:** Java · Python · TypeScript · C++<br>
+**Frameworks:** React Native · Expo · Node.js · Express · Tailwind CSS<br>
+**Data:** Supabase · SQLite<br>
+**Tools:** Git · GitHub · Arduino · VS Code<br>
+**Currently learning:** Linux · backend and API design
+
+### Also
+
+- **MLT Career Prep Fellow**, Class of 2029
+- Member of **ColorStack** and **NSBE**
+- **Orientation Leader** at Northeastern
+
+### Reach me
+
+[LinkedIn](https://www.linkedin.com/in/printemps/) · [printemps.v@northeastern.edu](mailto:printemps.v@northeastern.edu)
