@@ -1,6 +1,6 @@
 # Hi, I'm Venia
 
-I'm a Computer Science student at **Northeastern University** (Class of 2029), concentrating in systems and interested in building secure, reliable software. I'm looking for **software engineering internships for Summer 2027**.
+I'm a Computer Science student at **Northeastern University** (Class of 2029), concentrating in systems and interested in building secure, reliable software. I'm looking for **Tech internships for Summer 2027**.
 
 ### What I'm building
 
