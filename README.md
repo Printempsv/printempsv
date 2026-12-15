@@ -26,6 +26,7 @@ An AI-powered SOS feature that extends Verizon Family to college students by ale
 - **MLT Career Prep Fellow**, Class of 2029
 - Member of **ColorStack** and **NSBE**
 - **Orientation Leader** at Northeastern
+- **Treasurer** at Haitian Student Union
 
 ### Reach me
 
