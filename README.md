@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Venia 👋
 
-<!--
-**Printempsv/printempsv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Northeastern University (Class of 2029) with interests in software and systems engineering. Looking for more learning opportunities.
 
-Here are some ideas to get you started:
+What I'm currently building 🔨 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Vamo: Full-stack social travel discovery app building with friends in Oasis @ Northeastern (Fall 2026). Building with React, Node, Supabase, and TypeScript.
+Automated Chessboard: Integrating software with an XY motion system and electromagnet for human and computer gameplay. Building with C++ and Arduino. 
+
+🧰 Tech I Know
+
+Languages: Java, Python, TypeScript, C++
+Frameworks & tools: React, Git, Expo, Node.js
+Currently learning: Linux
+
+📫 Get in touch
+
+https://www.linkedin.com/in/printemps/ · printemps.v@northeastern.edu 
